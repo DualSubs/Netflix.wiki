@@ -23,3 +23,4 @@
     * `覆写`链接: [DualSubs.Netflix.stoverride](../raw/main/modules/DualSubs.Netflix.stoverride "🍿️ DualSubs: 🇳 Netflix")
 
 ## 更新日志
+  详见[🍿 DualSubs: 🎦 Universal#更新日志](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#更新日志)
