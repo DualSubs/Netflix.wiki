@@ -1,10 +1,11 @@
 ## 简介
   详见[🍿 DualSubs: 🎦 Universal#简介](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#简介)
 
-
 ## 功能列表
+  详见[🍿 DualSubs: 🎦 Universal#功能列表](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#功能列表)
 
 ## 使用说明
+  详见[🍿 DualSubs: 🎦 Universal#使用说明](../../Universal/wiki/🍿-DualSubs:-🎦-Universal#使用说明)
 
 ## 安装链接
 ### 🆕V0.9版
