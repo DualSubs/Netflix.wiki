@@ -1,4 +1,6 @@
 ## 简介
+  详见[🍿 DualSubs: 🎦 Universal#简介](../../../Universal/wiki/🍿-DualSubs:-🎦-Universal#简介)
+
 
 ## 功能列表
 
