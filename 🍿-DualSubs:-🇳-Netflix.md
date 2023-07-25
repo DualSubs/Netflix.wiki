@@ -5,18 +5,18 @@
 ## 使用说明
 
 ## 安装链接
-### 🆕V0.1版
-  * 兼容模式
+### 🆕V0.9版
+  * 兼容模式: 由于 Netflix 已为关键域名固定证书（禁止 MitM ），所以本脚本仅能于兼容模式下提供双语翻译字幕，由本项目 BoxJs 面板进行功能控制
   * Loon:
-    * 🆕点击一键安装: [DualSubs.Netflix.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/DualSubs-Netflix/main/plugin/DualSubs.Netflix.plugin "🍿️ DualSubs for 🇳 Netflix") 
-    * `插件`链接: [DualSubs.Netflix.plugin](../blob/main/plugin/DualSubs.Netflix.plugin?raw=true "🍿️ DualSubs for 🇳 Netflix")
+    * 🆕点击一键安装: [DualSubs.Netflix.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Netflix/main/modules/DualSubs.Netflix.plugin "🍿️ DualSubs: 🇳 Netflix") 
+    * `插件`链接: [DualSubs.Netflix.plugin](../raw/main/modules/DualSubs.Netflix.plugin "🍿️ DualSubs: 🇳 Netflix")
   * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.Netflix.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FDualSubs-Netflix%2Fmain%2Fqxrewrite%2FDualSubs.Netflix.qxrewrite%3Fraw%3Dtrue%2Ctag%3D%EF%BF%BD%EF%BF%BD%20DualSubs%20for%20%F0%9F%87%B3%20Netflix%22%5D%7D "🍿️ DualSubs for 🇳 Netflix")
-    * `重写`链接: [DualSubs.Netflix.qxrewrite](../blob/main/qxrewrite/DualSubs.Netflix.qxrewrite?raw=true "🍿️ DualSubs for 🇳 Netflix")
+    * 🆕点击一键安装: [DualSubs.Netflix.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FNetflix%2Fmain%2Fmodules%2FDualSubs.Netflix.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%87%B3%20Netflix%22%5D%7D "🍿️ DualSubs: 🇳 Netflix")
+    * `重写`链接: [DualSubs.Netflix.qxrewrite](../raw/main/modules/DualSubs.Netflix.snippet "🍿️ DualSubs: 🇳 Netflix")
   * Surge(Shadowrocket):
-    * 🆕点击一键安装(Shadowrocket): [DualSubs.Netflix.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/DualSubs-Netflix/main/sgmodule/DualSubs.Netflix.sgmodule "🍿️ DualSubs for 🇳 Netflix")
-    * `模块`链接: [DualSubs.Netflix.sgmodule](../blob/main/sgmodule/DualSubs.Netflix.sgmodule?raw=true "🍿️ DualSubs for 🇳 Netflix")
+    * 🆕点击一键安装(Shadowrocket): [DualSubs.Netflix.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Netflix/main/modules/DualSubs.Netflix.sgmodule "🍿️ DualSubs: 🇳 Netflix")
+    * `模块`链接: [DualSubs.Netflix.sgmodule](../raw/main/modules/DualSubs.Netflix.sgmodule "🍿️ DualSubs: 🇳 Netflix")
   * Stash:
-    * `覆写`链接: [DualSubs.Netflix.stoverride](../blob/main/stoverride/DualSubs.Netflix.stoverride?raw=true "🍿️ DualSubs for 🇳 Netflix")
+    * `覆写`链接: [DualSubs.Netflix.stoverride](../raw/main/modules/DualSubs.Netflix.stoverride "🍿️ DualSubs: 🇳 Netflix")
 
 ## 更新日志
