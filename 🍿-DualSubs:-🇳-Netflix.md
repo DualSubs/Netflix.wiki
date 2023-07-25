@@ -9,7 +9,7 @@
 
 ## 安装链接
 ### 🆕V0.9版
-  * 兼容模式: 由于 Netflix 已为关键域名固定证书（禁止MitM）,所以本脚本仅能于兼容模式下提供双语翻译字幕，由本项目 [🧰 BoxJs](./🧰-BoxJs) 面板进行功能控制
+  * 兼容模式: 由于 Netflix 已为关键域名固定证书（禁止MitM）,所以本脚本仅能于兼容模式下提供双语翻译字幕，由本项目 [🧰 BoxJs](../../Universal/wiki/🧰-BoxJs) 面板进行功能控制
   * Loon:
     * 🆕点击一键安装: [DualSubs.Netflix.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Netflix/main/modules/DualSubs.Netflix.plugin "🍿️ DualSubs: 🇳 Netflix") 
     * `插件`链接: [DualSubs.Netflix.plugin](../raw/main/modules/DualSubs.Netflix.plugin "🍿️ DualSubs: 🇳 Netflix")
