@@ -14,8 +14,8 @@
     * 🆕点击一键安装: [DualSubs.Netflix.plugin](https://api.boxjs.app/loon/import?plugin=https://raw.githubusercontent.com/DualSubs/Netflix/main/modules/DualSubs.Netflix.plugin "🍿️ DualSubs: 🇳 Netflix") 
     * `插件`链接: [DualSubs.Netflix.plugin](../raw/main/modules/DualSubs.Netflix.plugin "🍿️ DualSubs: 🇳 Netflix")
   * Quantumult X:
-    * 🆕点击一键安装: [DualSubs.Netflix.qxrewrite](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FNetflix%2Fmain%2Fmodules%2FDualSubs.Netflix.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%87%B3%20Netflix%22%5D%7D "🍿️ DualSubs: 🇳 Netflix")
-    * `重写`链接: [DualSubs.Netflix.qxrewrite](../raw/main/modules/DualSubs.Netflix.snippet "🍿️ DualSubs: 🇳 Netflix")
+    * 🆕点击一键安装: [DualSubs.Netflix.snippet](https://api.boxjs.app/quanx/add-resource?remote-resource=%7B%22rewrite_remote%22%3A%5B%22https%3A%2F%2Fraw.githubusercontent.com%2FDualSubs%2FNetflix%2Fmain%2Fmodules%2FDualSubs.Netflix.snippet%2Ctag%3D%F0%9F%8D%BF%20DualSubs%3A%20%F0%9F%87%B3%20Netflix%22%5D%7D "🍿️ DualSubs: 🇳 Netflix")
+    * `重写`链接: [DualSubs.Netflix.snippet](../raw/main/modules/DualSubs.Netflix.snippet "🍿️ DualSubs: 🇳 Netflix")
   * Surge(Shadowrocket):
     * 🆕点击一键安装(Shadowrocket): [DualSubs.Netflix.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Netflix/main/modules/DualSubs.Netflix.sgmodule "🍿️ DualSubs: 🇳 Netflix")
     * `模块`链接: [DualSubs.Netflix.sgmodule](../raw/main/modules/DualSubs.Netflix.sgmodule "🍿️ DualSubs: 🇳 Netflix")
