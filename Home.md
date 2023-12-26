@@ -1,5 +1,5 @@
 | [🍿️ DualSubs:<br>🎦 Streaming Media](../../DualSubs/wiki/🍿-DualSubs:-🎦-Streaming-Media) | [🍿️ DualSubs:<br>🇳 Netflix](./🍿-DualSubs:-🇳-Netflix) | [🍿️ DualSubs:<br>▶️ YouTube](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube) | [🍿️ DualSubs:<br>🎵 Spotify](../../Spotify/wiki/🍿-DualSubs:-🎵-Spotify) | |
-| :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: |
 | [简介](../../DualSubs/wiki/🍿-DualSubs:-🎦-Streaming-Media#简介) | [简介](./🍿-DualSubs:-🇳-Netflix#简介) | [简介](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube#简介) | [简介](../../Spotify/wiki/🍿-DualSubs:-🎵-Spotify#简介) | |
 | [使用说明](../../DualSubs/wiki/🍿-DualSubs:-🎦-Streaming-Media#使用说明) | [使用说明](./🍿-DualSubs:-🇳-Netflix#使用说明) | [使用说明](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube#使用说明) | [使用说明](../../Spotify/wiki/🍿-DualSubs:-🎵-Spotify#使用说明) | |
 | [功能列表](../../DualSubs/wiki/🍿-DualSubs:-🎦-Streaming-Media#功能列表) | [功能列表](./🍿-DualSubs:-🇳-Netflix#功能列表) | [功能列表](../../YouTube/wiki/🍿-DualSubs:-▶-YouTube#功能列表) | [功能列表](../../Spotify/wiki/🍿-DualSubs:-🎵-Spotify#功能列表) | |
