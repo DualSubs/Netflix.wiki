@@ -22,7 +22,7 @@
     * 🆕点击一键安装(Shadowrocket): [DualSubs.Netflix.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://raw.githubusercontent.com/DualSubs/Netflix/main/modules/DualSubs.Netflix.sgmodule "🍿️ DualSubs: 🇳 Netflix")
     * `模块`链接: [DualSubs.Netflix.sgmodule](../raw/main/modules/DualSubs.Netflix.sgmodule "🍿️ DualSubs: 🇳 Netflix")
   * Stash:
-      * 🆕点击一键安装: [DualSubs.Netflix.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/DualSubs/raw/main/plugin/DualSubs.Netflix.stoverride "🍿 DualSubs: 🇳 Netflix")
+      * 🆕点击一键安装: [DualSubs.Netflix.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Netflix/raw/main/plugin/DualSubs.Netflix.stoverride "🍿 DualSubs: 🇳 Netflix")
     * `覆写`链接: [DualSubs.Netflix.stoverride](../raw/main/modules/DualSubs.Netflix.stoverride "🍿️ DualSubs: 🇳 Netflix")
 
 ## 更新日志
