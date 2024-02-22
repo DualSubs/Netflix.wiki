@@ -24,7 +24,7 @@
   * Stash:
       * 🆕点击一键安装: [DualSubs.Netflix.stoverride](https://link.stash.ws/install-override/github.com/DualSubs/Netflix/raw/main/modules/DualSubs.Netflix.stoverride "🍿 DualSubs: 🇳 Netflix")
     * `覆写`链接: [DualSubs.Netflix.stoverride](../raw/main/modules/DualSubs.Netflix.stoverride "🍿️ DualSubs: 🇳 Netflix")
-  * Stash:
+  * Egern:
     * `模块`链接: [DualSubs.Netflix.yaml](../raw/main/modules/DualSubs.Netflix.yaml "🍿️ DualSubs: 🇳 Netflix")
 
 ## 更新日志
